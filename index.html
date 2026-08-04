@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="bootstrap-5.3.3-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="icons/all.min.css">
+    <link rel="stylesheet" href="icons/fontawesome.min.css">
+    <link rel="icon" href="xologo.png">
+    <title>Tic-Tac-Toe Game</title>
+</head>
+<body>
+    <header>
+        <img src="xologo.png" alt="xo-logo" width="40px">
+        <nav>
+            <p id="tes">Home</p>
+            <p id="aboutB">About</p>
+            <p id="contactB">Contact me</p>
+        </nav>
+        <div class="bar">
+            <span></span>
+            <span class="middlespan"></span>
+            <span></span>
+        </div>
+    </header>
+
+    <div class="title">Tic-Tac-Toe</div>
+
+    <div class="playerturn">
+        <div class="oturn">O Turn!</div>
+        <div class="xturn">X Turn!</div>
+    </div>
+    <div class="wintimes2">
+        <span class="owintimes">0</span> -
+        <span class="xwintimes">0</span>
+    </div>
+
+    <div class="msgbackground">
+        <div class="msg">
+            <div class="winer"></div>
+            <div class="wintimes">
+                <span class="owintimes"></span>-
+                <span class="xwintimes"></span>
+            </div>
+            <div class="buttons">
+                <button class="rematch">Rematch</button>
+                <button class="newgame">New Game</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="columns">
+        <div id="1" class="empty"></div>
+        <div id="2" class="empty"></div>
+        <div id="3" class="empty"></div>
+        <div id="4" class="empty"></div>
+        <div id="5" class="empty"></div>
+        <div id="6" class="empty"></div>
+        <div id="7" class="empty"></div>
+        <div id="8" class="empty"></div>
+        <div id="9" class="empty"></div>
+    </div>
+
+    <div class="xo d-none">
+        <i id="x" class="fa-solid fa-x"></i>
+        <i id="o" class="fa-solid fa-o"></i>
+    </div>
+    <div class="cl"></div>
+    
+    <footer>
+        <p>Tic-Tac-Toe Game</p>
+        <ul>
+            <a href="#"><li>Home</li></a>
+            <li>|</li>
+            <a href="#"><li id="aboutFoot" >About</li></a>
+            <li>|</li>
+            <a href="#"><li id="contactFoot">Contact me</li></a>
+        </ul>
+        <div>
+            <script>
+            let d = Date().split(" ");
+            document.writeln(d[3])
+            </script>&copy; All Rights Resived
+        </div>
+    </footer>
+    <!-- ____________________ about _____________________ -->
+     <div class="about family">
+        <i class="fa-solid fa-x close"></i>
+
+        <p>Hello, I am just a developer and a programer and this is my first published website.
+            if you want me to create you a website 
+            just <button>contact me</button>.
+        </p>
+     </div>
+    
+    <!-- _____________________ contact me _______________ -->
+    <div class="centeringContact">
+       <div class="contact family">
+        <i class="fa-solid fa-x close"></i>
+
+        <div class="whats">
+            <i class="fa-brands fa-square-whatsapp"></i>
+            <span id="w">Contact me on WhatsApp.</span>
+        </div>
+        <div class="telegram">
+            <i class="fa-brands fa-telegram"></i>
+            <span id="t">Contact me on Telegram.</span>
+        </div>
+       </div>
+    </div>
+    
+
+    <script src="gameInteraction.js"></script>
+    <!-- <script src="barInteraction.js"></script> -->
+
+</body>
+</html>

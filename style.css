@@ -1,0 +1,427 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+
+/* ---------------------------- */
+/* _________________________ Header _______________ */
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 10%;
+    background-color: rgb(0, 218, 218);
+    font-weight: bold;
+    box-shadow: 0 0 15px black;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+header p{
+    text-decoration: none;
+    display: inline;
+    margin-left: 50px;
+    color: rgb(255, 255, 255);
+    transition: 0.4s;
+}
+header p:hover{
+    color: #08898d;
+}
+header p:active{
+    color: white;
+}
+
+.bar:hover{
+    opacity: 0.7;
+    cursor: pointer;
+}
+.bar:active > span{
+    background-color: white;
+}
+.bar span{
+    display: block;
+    background-color: #000000;
+    width: 23px;
+    margin: 2.6px 0;
+    padding: 2px;
+    border-radius: 10px;
+}
+.bar{
+    display: none;
+}
+
+.illuminate{
+    color: #f07b7b;
+}
+/* -------> header media queries */
+@media (max-width: 550px){
+    .bar{
+        display: block;
+    }
+    header nav{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        background-color: rgb(0, 218, 218);
+        width: 100%;
+        position: absolute;
+        right: 0;
+        top: 40px;
+        padding-top: 20px;
+        transform: rotateX(90deg);
+        transform-origin: center top;
+    }
+    header p{
+        padding: 5px 20px;
+        margin: 10px 20px;
+        border: 3px solid black;
+        border-radius: 5px;
+        box-shadow: 2px 3px 0 black;
+        background-color: #117d8b;
+        width: 90vw;
+        text-align: center;
+        cursor: pointer;
+
+    }
+    header p:hover{
+        opacity: 0.6;
+        color: azure;
+    }
+    header p:active{
+        box-shadow: 0.3px 0.6px 0 black;
+    }
+    header{
+        padding: 10px 20px;
+    }
+    .columns{
+        column-gap: 23px !important;
+        row-gap: 23px !important;
+        width: 350px !important;
+        height: 350px !important;
+    }
+    .wintimes2{
+        margin-top: 50px;
+        margin-bottom: -30px;
+    }
+
+    .msg{
+        height: 40vh !important;
+        margin-top: 50% !important;
+    }
+    .playerturn .oturn,.playerturn .xturn{
+        font-size: 39px;
+    }
+
+    footer li{
+        font-size: 15px !important;
+    }
+
+}
+
+@media (max-width: 377px){
+    .playerturn div{
+        font-size: 30px !important;
+        /* margin: 5px 0 20px !important; */
+    }
+    .playerturn .oturn{
+        margin-left: 0 !important;
+        float: left !important;
+    }
+    .playerturn .xturn{
+        margin-right: 0 !important;
+        float: right !important;
+    }
+    .wintimes2{
+        font-size: 30px !important;
+    }
+    .columns{
+        column-gap: 17px !important;
+        row-gap: 17px !important;
+        width: 300px !important;
+        height: 300px !important;
+    }
+    i{
+        font-size: 50px !important;
+    }
+    footer ul{
+        width: 95vw;
+        justify-content: space-between !important;
+    }
+    footer li{
+        font-size: 11px !important;
+    }
+
+}
+
+
+/* ________________________ Hero content */
+.title{
+    font-size: 50px;
+    font-weight: bold;
+    text-align: center;
+    background-image: 
+    linear-gradient(to right, rgb(27, 121, 124) 20%,
+    rgb(33, 121, 84)
+    );
+    background-clip: text;
+    color: transparent;
+    margin-top: 20px;
+
+}
+.playerturn{
+    display: flex;
+    justify-content: center;
+    margin-bottom: -80px;
+}
+.playerturn div{
+    font-size: 2.5rem;
+    font-family: fantasy;
+    margin: 25px 10% ;
+}
+.oturn{
+    color:rgb(25, 135, 84);
+}
+.xturn{
+    color:rgb(165, 30, 30);
+}
+.wintimes2{
+    font-size: 2.5rem;
+    font-family: fantasy;
+    text-align: center;
+}
+
+.columns{
+    border: 3px solid rgb(0, 238, 255);
+    border-radius: 10px;
+    width: 350px;
+    height: 350px;
+    margin: 30px auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    grid-template-rows: auto auto auto;
+    column-gap: 20px;
+    row-gap: 20px;
+    box-shadow: 0 0 10px rgb(146, 145, 145);
+}
+
+.columns div{
+    background-color: rgb(63, 63, 63);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.columns div:hover{
+    opacity: 0.8;
+}
+.columns div:active{
+    opacity: 1;
+}
+
+/* _______________________________ Footer */
+
+footer{
+    font-weight: 800;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(171, 255, 255);
+    padding: 20px;
+    opacity: 0.8;
+}
+
+footer li{
+    margin:0 10px;
+    color: rgb(16, 145, 23);
+    list-style: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+footer li:nth-child(odd):hover{
+    color: rgb(184, 29, 29);
+    opacity: 1;
+    text-shadow: 0 0 8px rgb(0, 255, 255);
+}
+footer li:nth-child(odd):active{
+    color: rgb(16, 145, 23);
+    opacity: 1;
+}
+footer ul{
+    display: flex;
+    /* flex-direction: column; */
+    align-items: center;
+    justify-content: center;
+}
+
+/* _______________________________ About */
+
+.about{
+    position: absolute;
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 7px;
+    top: 30%;
+    margin: 0 10%;
+    transform-origin: center center;
+    transform: rotateX(90deg);
+    z-index: 10;
+}
+.about button{
+    border: none;
+    text-decoration: underline;
+    background-color: transparent;
+    color: rgb(28, 112, 28);
+}
+.about button:hover{
+    color: rgb(112, 28, 28);
+    text-shadow: 0 0 10px rgb(28, 106, 112);
+}
+
+/* _______________________________ Contact */
+.centeringContact{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+}
+.contact{
+    position: absolute;
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 7px;
+    top: 30%;
+    transform-origin: center center;
+    transform: rotateX(90deg);
+    z-index: 10;
+
+}
+.close{
+    font-size: 14px !important;
+    margin-left: 95%;
+    color: rgb(146, 24, 24);
+    cursor: pointer;
+}
+.family{
+    font-family:monospace;
+    box-shadow: 0 0 5px black;
+}
+.contact div{
+    border: 2.5px solid black;
+    border-radius: 7px;
+    margin-top: 6px;
+    padding: 5px;
+    font-weight: 800;
+}
+.contact i{
+    font-size: 28px;
+}
+.contact .whats i{
+    color: green;
+}
+.contact .whats{
+    border-color: green;
+    transition: 0.6s;
+    background-color: rgba(60, 255, 0, 0.199);
+}
+.contact .whats:hover, .contact .telegram:hover{
+    opacity: 0.7;
+}
+.contact .whats:hover{
+    box-shadow: 0 0 10px green;
+}
+.contact .telegram:hover{
+    box-shadow: 0 0 10px rgb(0, 140, 255);
+}
+.contact .whats:active, .contact .telegram:active{
+    opacity: 1;
+}
+.contact .telegram i{
+    color: rgb(0, 140, 255);
+}
+.contact .telegram{
+    border-color: rgb(0, 140, 255);
+    background-color: rgba(0, 140, 255, 0.199);
+    transition: 0.6s;
+}
+
+
+/* ------------------------ MSG */
+.msgbackground{
+    /* height: 0; */
+    width: 100vw;
+    background-color: #00000034;
+    position: absolute;
+    top: 0;
+    display: none;
+    justify-content: center;
+}
+.msg{
+    border: 3px solid black;
+    background-color: white;
+    border-radius: 7px;
+    width: fit-content;
+    height: 40vh;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    z-index: 10;
+    margin: 20% 0;
+}
+
+.winer{
+    font-size: 2.4rem;
+    font-weight: bold;
+    text-shadow: 3px 2px 0 black
+}
+
+.wintimes{
+    font-size: xx-large;
+    font-weight: bold;
+}
+
+/* ___ buttons _____ */
+.rematch{
+    font-weight: 700;
+    padding: 7px;
+    background-color: rgb(0, 255, 170);
+    border: 3px solid #000000;
+    box-shadow: 2px 3px 0 black;
+    border-radius: 5px;
+}
+.rematch:hover{
+    background-color: rgba(0, 255, 170, 0.541);
+}
+.rematch:active{
+    background-color: rgb(0, 255, 170);
+    box-shadow: 0.5px 1px 0 black;
+}
+.newgame{
+    font-weight: 700;
+    padding: 7px;
+    background-color: rgb(196, 196, 196);
+    border: 3px solid black;
+    box-shadow: 2px 3px 0 black;
+    border-radius: 5px;
+}
+.newgame:hover{
+    background-color: rgba(196, 196, 196, 0.514);
+}
+.newgame:active{
+    background-color: rgb(196, 196, 196);
+    box-shadow: 0.5px 1px 0 black;
+}
+
+
