@@ -98,13 +98,13 @@ cols.addEventListener("click", (e)=>{
 
         let div1 = document.getElementById(theTrilogy[0]);
         let i1 = div1.querySelector("i");
-        i1.style.cssText += "text-shadow: 0px 0px 20px rgb(0, 255, 255);"
+        i1.style.cssText += "text-shadow: rgb(255 255 255) 5px 2px 0px;"
         let div2 = document.getElementById(theTrilogy[1]);
         let i2 = div2.querySelector("i");
-        i2.style.cssText += "text-shadow: 0px 0px 20px rgb(0, 255, 255);"
+        i2.style.cssText += "text-shadow: rgb(255 255 255) 5px 2px 0px;"
         let div3 = document.getElementById(theTrilogy[2]);
         let i3 = div3.querySelector("i");
-        i3.style.cssText += "text-shadow: 0px 0px 20px rgb(0, 255, 255);"
+        i3.style.cssText += "text-shadow: rgb(255 255 255) 5px 2px 0px;"
 
         msgText.textContent = Winer;
         msgText.style.cssText = "color: rgb(165, 30, 30);"
@@ -124,13 +124,13 @@ cols.addEventListener("click", (e)=>{
     
         let div1 = document.getElementById(theTrilogy[0]);
         let i1 = div1.querySelector("i");
-        i1.style.cssText += "text-shadow: 0px 0px 20px rgb(0, 255, 255);"
+        i1.style.cssText += "text-shadow: rgb(255 255 255) 5px 2px 0px;"
         let div2 = document.getElementById(theTrilogy[1]);
         let i2 = div2.querySelector("i");
-        i2.style.cssText += "text-shadow: 0px 0px 20px rgb(0, 255, 255);"
+        i2.style.cssText += "text-shadow: rgb(255 255 255) 5px 2px 0px;"
         let div3 = document.getElementById(theTrilogy[2]);
         let i3 = div3.querySelector("i");
-        i3.style.cssText += "text-shadow: 0px 0px 20px rgb(0, 255, 255);"
+        i3.style.cssText += "text-shadow: rgb(255 255 255) 5px 2px 0px;"
 
         msgText.textContent = Winer;
         msgText.style.cssText = "color: rgb(25, 135, 84);"
