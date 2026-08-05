@@ -238,7 +238,7 @@ function showAboutF(){
     transform: rotateX(0); transition: 0.8s";
     aboutContainer.style.cssText = " width: 100%;\
     height: 100%;\
-    background: #00000057;"
+    background: #00000057;z-index: 10;"
 };
 function hideAboutF(){
     about.style.cssText = "transform-origin: center \
