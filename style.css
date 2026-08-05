@@ -8,6 +8,12 @@ body{
     font-family: "Orbitron" !important;
 }
 
+@font-face {
+  font-family: 'Orbitron';
+  src: url('./fonts/Orbitron-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900; /* supports the full range */
+  font-style: normal;
+}
 
 /* ---------------------------- */
 /* _________________________ Header _______________ */
