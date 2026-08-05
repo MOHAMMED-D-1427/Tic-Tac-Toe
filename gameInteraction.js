@@ -229,28 +229,42 @@ let about = document.querySelector(".about");
 let contactBtn = document.querySelector(".about button");
 let i2 = document.querySelector(".contact i");
 let contact = document.querySelector(".contact");
+let contactContainer = document.querySelector(".centeringContact");
+let aboutContainer = document.querySelector(".aboutContainer");
 
 // ----------------> About functions _____________________
 function showAboutF(){
     about.style.cssText = "transform-origin: center center; \
     transform: rotateX(0); transition: 0.8s";
+    aboutContainer.style.cssText = " width: 100%;\
+    height: 100%;\
+    background: #00000057;"
 };
 function hideAboutF(){
     about.style.cssText = "transform-origin: center \
     center; transform: rotateX(90deg); \
     transition: 0.8s";
     aboutB.classList.remove("illuminate");
+    aboutContainer.style.cssText = "background: transperant;";
+    setTimeout(()=>aboutContainer.style.cssText = " width: 0;\
+    height: 0",1000)
 };
 
 // ----------------> Contact functions ____________________
 function showContactF(){
     contact.style.cssText = "transform-origin: center center;\
     transform: rotateX(0); transition: 0.8s";
+    contactContainer.style.cssText = "background: #00000066;width: 100%;\
+    height: 100%; z-index: 10;"
 };
 function hideContactF(){
     contact.style.cssText = "transform-origin: center center;\
     transform: rotateX(90deg); transition: 0.8s";
     contactB.classList.remove("illuminate");
+    contactContainer.style.cssText = "background: transperant;z-index: 10;"
+    setTimeout(()=>contactContainer.style.cssText = "width: 0;\
+    height: 0; z-index: -1;",1000);
+    
 };
 
 // ------> Hide about ------------------------
