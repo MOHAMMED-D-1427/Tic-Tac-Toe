@@ -1,3 +1,10 @@
+@font-face {
+  font-family: 'Orbitron';
+  src: url('./fonts/Orbitron-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900; /* supports the full range */
+  font-style: normal;
+}
+
 body{
     margin: 0;
     padding: 0;
@@ -5,13 +12,11 @@ body{
     scroll-behavior: smooth;
     font-family: "Orbitron" !important;
 }
+/* html{
+    font-family: "Orbitron" !important;
 
-@font-face {
-  font-family: 'Orbitron';
-  src: url('./fonts/Orbitron-VariableFont_wght.ttf') format('truetype');
-  font-weight: 100 900; /* supports the full range */
-  font-style: normal;
-}
+} */
+
 
 
 /* ---------------------------- */
@@ -129,6 +134,16 @@ header p:active{
         font-size: 15px !important;
     }
 
+}
+
+@media(max-width:470px){
+    .msg{
+        scale: 0.8;
+    }
+    .winer{
+        font-size: 2rem;
+        white-space: nowrap;
+    }
 }
 
 @media (max-width: 377px){
@@ -380,9 +395,11 @@ footer ul{
 /* ------------------------ MSG */
 .msgbackground{
     /* height: 0; */
+    position: fixed;
+    top: 0;
+    z-index: 10;
     width: 100vw;
     background-color: #00000034;
-    position: absolute;
     top: 0;
     display: none;
     justify-content: center;
