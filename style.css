@@ -71,6 +71,12 @@ header p:active{
     color: #f07b7b;
 }
 /* -------> header media queries */
+@media(min-width: 551px){
+    header nav{
+        transform: rotateX(0) !important;
+        transition: 0s !important;
+    }
+}
 @media (max-width: 550px){
     .bar{
         display: block;
@@ -362,33 +368,56 @@ footer ul{
 .contact i{
     font-size: 28px;
 }
-.contact .whats i{
-    color: green;
+.contact a{
+    color: black;
 }
-.contact .whats{
-    border-color: green;
-    transition: 0.6s;
-    background-color: rgba(60, 255, 0, 0.199);
+
+.github i{
+    color: rgb(94, 0, 131);
 }
-.contact .whats:hover, .contact .telegram:hover{
+.github{
+    background-color: rgba(94, 0, 131, 0.24);
+}
+.github:hover{
+    box-shadow: 0 0 10px rgb(94, 0, 131);
+}
+
+.github:hover, .reddit:hover, .linkedin:hover{
     opacity: 0.7;
 }
-.contact .whats:hover{
-    box-shadow: 0 0 10px green;
-}
-.contact .telegram:hover{
+
+.linkedin:hover{
     box-shadow: 0 0 10px rgb(0, 140, 255);
 }
-.contact .whats:active, .contact .telegram:active{
+.whats:active, .linkedin:active{
     opacity: 1;
 }
-.contact .telegram i{
+.linkedin i{
     color: rgb(0, 140, 255);
 }
-.contact .telegram{
-    border-color: rgb(0, 140, 255);
+.linkedin{
     background-color: rgba(0, 140, 255, 0.199);
+}
+
+.reddit:hover{
+    box-shadow: 0 0 10px rgb(248, 70, 0);
+}
+.reddit i{
+    color: rgb(248, 70, 0);
+}
+.reddit{
+    background-color: rgb(248 70 0 / 28%);
+}
+.reddit, .linkedin, .github, .facebook{
+    cursor: pointer;
     transition: 0.6s;
+}
+
+.facebook:hover{
+    box-shadow: 0 0 10px blue;
+}
+.facebook{
+    background-color: rgba(4, 0, 248, 0.28);
 }
 
 
