@@ -150,6 +150,9 @@ header p:active{
         font-size: 2rem;
         white-space: nowrap;
     }
+    .contact{
+        scale: 0.8;
+    }
 }
 
 @media (max-width: 377px){
@@ -353,10 +356,7 @@ footer ul{
     color: rgb(146, 24, 24);
     cursor: pointer;
 }
-/* .family{
-    font-family:monospace;
-    box-shadow: 0 0 5px black;
-} */
+
 
 .contact div{
     border: 2.5px solid black;

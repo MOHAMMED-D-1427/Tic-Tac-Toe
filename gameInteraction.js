@@ -303,47 +303,8 @@ contactFoot.addEventListener("click", ()=>{
     setTimeout(showContactF, 800);
 });
 
-// ___________________________________________________
-// ___________________ Cotact me _______________________
 
 
-
-// ----> Show the phone number of Whatsup
-let whats = document.querySelector(".whats");
-whats.addEventListener("click", (e)=>{
-    w.style.cssText = "opacity: 0; transition: 0.8s"
-    function showN(){
-        w.textContent = "+212693764562";
-        w.style.cssText = "opacity: 1; transition: 0.8s";
-    };
-    setTimeout(showN, 1000);
-    whats.addEventListener("mouseleave", ()=>{
-        w.style.cssText = "opacity: 0; transition: 0.8s"
-        function hideN(){
-            w.textContent = "Contact me on WhatsApp.";
-            w.style.cssText = "opacity: 1; transition: 0.8s";
-        };
-        setTimeout(hideN, 1000);
-    });
-});
-// ----> Show the phone number of Telegram
-let telegram = document.querySelector(".telegram");
-telegram.addEventListener("click", (e)=>{
-    t.style.cssText = "opacity: 0; transition: 0.8s"
-    function showN(){
-        t.textContent = "+212693764562";
-        t.style.cssText = "opacity: 1; transition: 0.8s";
-    };
-    setTimeout(showN, 1000);
-    telegram.addEventListener("mouseleave", ()=>{
-        t.style.cssText = "opacity: 0; transition: 0.8s"
-        function hideN(){
-            t.textContent = "Contact me on Telegram.";
-            t.style.cssText = "opacity: 1; transition: 0.8s";
-        };
-        setTimeout(hideN, 1000);
-    });
-});
 
 
 // ___________________________________________________________________
